@@ -1,0 +1,654 @@
+@media (min-width: 1025px) and (max-width: 1440px) {
+    nav {
+        padding: 20px 50px;
+    }
+    .header {
+        padding: 8em 3em 0;
+    }
+    .text h1 {
+        font-size: 2.5em;
+        width: 100%;
+    }
+    .header img {
+        width: 700px;
+    }
+    .header button {
+        padding: 10px 20px;
+    }
+    .first-section {
+        padding: 4em;
+    }
+    h2 {
+        font-size: 1.7em;
+        width: 80%;
+        margin: 10px 0;
+    }
+    .first-section p {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+    .section2-div2 button {
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding: 4em 3em;
+    }
+    .section2-div1 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .section2-div2,
+    .section2-div3 {
+        width: 50%;
+    }
+    .section2-div1 h2,
+    .section4-div1 h2,
+    .section3-div1 h2,
+    .section4-div1 h2,
+    .section5-div1 h2,
+    .section3-div2 div h3 {
+        width: 80%;
+        font-size: 1.5em;
+        margin: 10px auto;
+    }
+    .section2-div1 img {
+        width: 70%;
+        margin: 10px auto;
+    }
+    .section4 img,
+    .section5 img,
+    .section3-div2 img {
+        width: 40%;
+    }
+    .section2 img {
+        width: 80%;
+    }
+    .section3-div1,
+    .section3-div2,
+    .section4-div1 {
+        gap: 30px;
+    }
+    .section3 p,
+    .section4 p,
+    .section5 p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div1 p,
+    .section3-div2 div p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div2 div a, 
+    .section4-div1 a {
+        margin: 10%;
+    }
+    .section4-div1 p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div2 div {
+        margin-left: 0;
+    }
+    .section3-div2 {
+        gap: 30px;
+    }
+    .footer {
+        padding: 3em 2em !important;
+    }
+    .reasons {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+    }
+    .box {
+        width: 30%;
+        padding: 20px;
+    }
+    .box p {
+        font-size: 1em;
+    }
+    .grid {
+        width: 100%;
+    }
+    .grid h4 {
+        margin-bottom: 10px;
+        font-size: 1em;
+    }
+    .section2-div2 .lg-btn {
+        display: block;
+    }
+    .section2-div2 .mobile-btn {
+        display: none;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1024px) {
+    nav {
+        padding: 20px 50px;
+    }
+    .header {
+        padding: 8em 3em 0;
+    }
+    .text h1 {
+        font-size: 2.5em;
+        width: 100%;
+    }
+    .header img {
+        width: 700px;
+    }
+    .header button {
+        padding: 10px 20px;
+    }
+    .first-section {
+        padding: 4em;
+    }
+    h2 {
+        font-size: 1.7em;
+        width: 80%;
+        margin: 10px 0;
+    }
+    .first-section p {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+    .section2-div2 button {
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding: 4em 3em;
+        gap: 20px;
+    }
+    .section2-div1 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .section2-div2,
+    .section2-div3 {
+        width: 50%;
+    }
+    .section2-div1 h2,
+    .section4-div1 h2,
+    .section3-div1 h2,
+    .section4-div1 h2,
+    .section5-div1 h2,
+    .section3-div2 div h3 {
+        width: 80%;
+        font-size: 1.5em;
+        margin: 10px auto;
+    }
+    .section2-div1 img {
+        width: 70%;
+        margin: 10px auto;
+    }
+    .section4 img,
+    .section5 img,
+    .section3-div2 img {
+        width: 45%;
+    }
+    .section2 img {
+        width: 80%;
+    }
+    .section3-div1,
+    .section3-div2,
+    .section4-div1 {
+        gap: 20px;
+    }
+    .section3 p,
+    .section4 p,
+    .section5 p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div1 p,
+    .section3-div2 div p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div2 div a, 
+    .section4-div1 a {
+        margin: 10%;
+    }
+    .section4-div1 p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div2 div {
+        margin-left: 0;
+    }
+    .section3-div2 {
+        gap: 30px;
+    }
+    .footer {
+        padding: 3em 2em !important;
+    }
+    .reasons {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .box {
+        width: 30%;
+        padding: 20px;
+    }
+    .box p {
+        font-size: 1em;
+    }
+    .grid {
+        width: 100%;
+    }
+    .grid h4 {
+        margin-bottom: 10px;
+        font-size: 1em;
+    }
+    .section2-div2 .lg-btn {
+        display: block;
+    }
+    .section2-div2 .mobile-btn {
+        display: none;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+    ul {
+        /* display: none; */
+    }
+    nav {
+        padding: 20px 50px;
+    }
+    .header {
+        padding: 8em 3em 0;
+    }
+    .text h1 {
+        font-size: 2em;
+        width: 100%;
+    }
+    .header img {
+        width: 500px;
+    }
+    .header button {
+        padding: 10px 20px;
+    }
+    .first-section {
+        padding: 3em;
+    }
+    h2 {
+        font-size: 1.5em;
+        width: 100%;
+        margin: 10px 0;
+    }
+    .first-section p {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+    .section2-div2 button {
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding: 3em;
+        flex-direction: column;
+        gap: 50px;
+    }
+    .section2-div1 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .section2-div2,
+    .section2-div3 {
+        width: 50%;
+    }
+    .section2-div1 h2,
+    .section4-div1 h2,
+    .section3-div1 h2,
+    .section4-div1 h2,
+    .section5-div1 h2,
+    .section3-div2 div h3 {
+        width: 80%;
+        font-size: 1.5em;
+        margin: 10px auto;
+        text-align: center;
+    }
+    .section2-div1 img {
+        width: 75%;
+        margin: 10px auto;
+    }
+    .section4 img,
+    .section5 img,
+    .section3-div2 img,
+    .section2 img {
+        width: 75%;
+    }
+    .section3-div1,
+    .section3-div2,
+    .section4-div1 {
+        flex-direction: column;
+        width: 100%;
+        gap: 0px;
+    }
+    .section3 p,
+    .section4 p,
+    .section5 p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div1 p,
+    .section3-div2 div p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div2 div a, 
+    .section4-div1 a {
+        margin: 10%;
+    }
+    .section4-div1 p {
+        width: 80%;
+        margin: 10px auto;
+    }
+    .section3-div2 div {
+        margin-left: 0;
+    }
+    .section3-div2 {
+        gap: 30px;
+    }
+    .footer {
+        padding: 3em 2em !important;
+    }
+    .footer h1 {
+        font-size: 2.3em;
+    }
+    .reasons {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .box {
+        width: 30%;
+        padding: 20px;
+    }
+    .box p {
+        font-size: 1em;
+    }
+    .grid {
+        width: 100%;
+    }
+    .grid h4 {
+        margin-bottom: 10px;
+        font-size: 1em;
+    }
+    .section2-div2 .lg-btn {
+        display: none;
+    }
+    .section2-div2 .mobile-btn {
+        display: block;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    ul {
+        display: none;
+    }
+    nav {
+        padding: 20px 50px;
+    }
+    .header {
+        padding: 8em 3em 0;
+    }
+    .text h1 {
+        font-size: 2em;
+        width: 100%;
+    }
+    .header img {
+        width: 500px;
+    }
+    .header button {
+        padding: 10px 20px;
+    }
+    .first-section {
+        padding: 3em;
+    }
+    h2 {
+        font-size: 1.5em;
+        width: 100%;
+        margin: 10px 0;
+    }
+    .first-section p {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .section2-div2 button {
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding: 3em;
+        flex-direction: column;
+        gap: 50px;
+    }
+    .section2-div1 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .section2-div2,
+    .section2-div3 {
+        width: 50%;
+    }
+    .section2-div1 h2,
+    .section4-div1 h2,
+    .section3-div1 h2,
+    .section4-div1 h2,
+    .section5-div1 h2,
+    .section3-div2 div h3 {
+        width: 100%;
+        font-size: 1.5em;
+        text-align: center;
+    }
+    .section2-div1 img {
+        width: 75%;
+        margin: 10px auto;
+    }
+    .section4 img,
+    .section5 img,
+    .section3-div2 img,
+    .section2 img {
+        width: 75%;
+    }
+    .section3-div1,
+    .section3-div2,
+    .section4-div1 {
+        flex-direction: column;
+        width: 100%;
+        gap: 0px;
+    }
+    .section3-div1 p {
+        width: 100%;
+        margin-top: 10px;
+    }
+    .section3-div2 div {
+        margin-left: 0;
+    }
+    .section3-div2 {
+        gap: 30px;
+    }
+    .footer {
+        padding: 3em 2em !important;
+    }
+    .footer h1 {
+        font-size: 2.3em;
+    }
+    .reasons {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .boxes {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .box {
+        width: 80%;
+        padding: 20px;
+    }
+    .box p {
+        font-size: 1em;
+    }
+    .grid {
+        width: 100%;
+    }
+    .grid h4 {
+        margin-bottom: 10px;
+        font-size: 1em;
+    }
+    .section2-div2 .lg-btn {
+        display: none;
+    }
+    .section2-div2 .mobile-btn {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    ul {
+        display: none;
+    }
+    nav {
+        padding: 10px 50px;
+    }
+    .header {
+        padding: 8em 1em 0;
+    }
+    .text h1 {
+        font-size: 2em;
+        width: 100%;
+    }
+    .header img {
+        width: 100%;
+    }
+    .header button {
+        padding: 10px 20px;
+    }
+    .first-section {
+        padding: 3em 1em;
+    }
+    h2 {
+        font-size: 1.5em;
+        width: 100%;
+        margin: 10px 0;
+    }
+    .first-section p {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .section2-div2 button {
+        margin-top: 10px;
+        border-radius: 10px;
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+    .section2,
+    .section3,
+    .section4,
+    .section5 {
+        padding: 3em 1em;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .section2-div1 {
+        width: 100%;
+    }
+
+    .section2-div2,
+    .section2-div3 {
+        width: 50%;
+    }
+    .section2-div1 h2,
+    .section4-div1 h2,
+    .section3-div1 h2,
+    .section4-div1 h2,
+    .section5-div1 h2,
+    .section3-div2 div h3 {
+        width: 100%;
+        font-size: 1.5em;
+        text-align: center;
+    }
+    .section2-div1 img,
+    .section4 img,
+    .section5 img,
+    .section3-div2 img,
+    .section2 img {
+        width: 100%;
+    }
+    .section3-div1,
+    .section3-div2,
+    .section4-div1 {
+        flex-direction: column;
+        width: 100%;
+        gap: 0px;
+    }
+    .section3-div1 p {
+        width: 100%;
+        margin-top: 10px;
+    }
+    .section3-div2 div {
+        margin-left: 0;
+    }
+    .section3-div2 {
+        gap: 30px;
+    }
+    .footer {
+        padding: 3em 2em !important;
+    }
+    .footer h1 {
+        font-size: 2em;
+    }
+    .reasons {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .boxes {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .box {
+        width: 80%;
+        padding: 20px;
+    }
+    .box p {
+        font-size: 1em;
+    }
+    .grid {
+        width: 100%;
+    }
+    .grid h4 {
+        margin-bottom: 10px;
+        font-size: 1em;
+    }
+    .section2-div2 .lg-btn {
+        display: none;
+    }
+    .section2-div2 .mobile-btn {
+        display: block;
+    }
+}
